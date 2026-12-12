@@ -1,0 +1,21 @@
+﻿id,titre,categorie,batiment,salle,description,urgence,impact,gravite,score,statut,date_signalement,date_resolution
+1,Fuite d'eau,Plomberie,Bâtiment A,Laboratoire 2,Fuite sous l'évier du laboratoire,5,4,5,28,Nouveau,2026-12-01,
+2,Panne d'éclairage,Électricité,Bâtiment B,Salle 103,Plusieurs lampes ne fonctionnent pas,2,2,1,11,En cours,2026-12-02,
+3,Ordinateur en panne,Informatique,Bâtiment A,Salle informatique 1,Un ordinateur ne démarre plus,3,2,2,15,Nouveau,2026-12-03,
+4,Climatiseur arrêté,Climatisation,Bâtiment C,Salle 204,Le climatiseur ne démarre pas,3,4,3,20,En cours,2026-12-03,
+5,Chaise endommagée,Mobilier,Bâtiment B,Salle 105,Une chaise est instable,2,1,2,10,Résolu,2026-11-25,2026-11-27
+6,Prise électrique abîmée,Électricité,Bâtiment A,Salle 12,Une prise est fissurée et doit être vérifiée,4,3,4,22,Nouveau,2026-12-04,
+7,Robinet défectueux,Plomberie,Bâtiment C,Sanitaires 1,Le robinet continue de couler,2,2,2,12,Résolu,2026-11-26,2026-11-28
+8,Connexion Internet instable,Informatique,Bâtiment A,Salle informatique 2,La connexion se coupe régulièrement,3,4,2,19,En cours,2026-12-04,
+9,Fenêtre cassée,Sécurité,Bâtiment B,Salle 201,Une vitre est fissurée,4,4,5,25,Nouveau,2026-12-05,
+10,Déchets non évacués,Propreté,Bâtiment C,Couloir 2,Des déchets sont présents depuis plusieurs jours,2,3,2,14,Nouveau,2026-12-05,
+11,Porte qui ne ferme pas,Sécurité,Bâtiment A,Entrée principale,La porte ne se verrouille pas correctement,4,5,4,26,En cours,2026-11-28,
+12,Projecteur défectueux,Informatique,Bâtiment B,Amphithéâtre,Le projecteur ne s'allume plus,3,4,3,20,Résolu,2026-11-20,2026-11-22
+13,Fuite au plafond,Plomberie,Bâtiment C,Salle 301,Trace d'humidité et gouttes après la pluie,5,5,4,29,Nouveau,2026-12-06,
+14,Table endommagée,Mobilier,Bâtiment A,Salle 14,Pied de table desserré,1,2,2,9,Résolu,2026-11-18,2026-11-19
+15,Ventilation bruyante,Climatisation,Bâtiment B,Laboratoire 1,Le système de ventilation produit un bruit anormal,2,3,3,15,En cours,2026-12-06,
+16,Éclairage de secours éteint,Sécurité,Bâtiment C,Escalier principal,L'éclairage de secours ne fonctionne pas,5,5,5,30,Nouveau,2026-12-07,
+17,Clavier défectueux,Informatique,Bâtiment A,Salle informatique 1,Plusieurs touches ne répondent plus,1,1,1,6,Résolu,2026-11-15,2026-11-16
+18,Canalisation bouchée,Plomberie,Bâtiment B,Sanitaires 2,L'eau s'écoule difficilement,3,3,3,18,En cours,2026-12-07,
+19,Poubelle manquante,Propreté,Bâtiment A,Couloir 1,Absence de poubelle dans le couloir,1,2,1,8,Nouveau,2026-12-08,
+20,Défaut de serrure,Sécurité,Bâtiment B,Local technique,La serrure est difficile à fermer,3,3,4,19,Résolu,2026-11-22,2026-11-24
